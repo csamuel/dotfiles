@@ -5,6 +5,7 @@ lib.mkIf config.profiles.game-dev.enable {
     casks = [
       "epic-games"
       "godot"
+      "blender"
     ];
     masApps = {
       "Xcode" = 497799835;
