@@ -87,6 +87,7 @@
       "anthropics/tap"
       "azure/functions"
       "FelixKratz/formulae"
+      "anomalyco/tap"
     ];
     masApps = {
       "DaisyDisk" = 411643860;
