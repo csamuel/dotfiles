@@ -80,7 +80,6 @@
       "zoom"
       ## taps
       "anthropics/tap/ant"
-      "crmne/tap/fastpotify"
     ];
     taps = [
       "anthropics/tap"
