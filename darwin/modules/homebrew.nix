@@ -18,7 +18,6 @@
       "pulumi"
       "yt-dlp"
       # taps
-      "anomalyco/tap/opencode"
     ];
     casks = [
       "1password"
@@ -86,7 +85,6 @@
       "anthropics/tap"
       "azure/functions"
       "FelixKratz/formulae"
-      "anomalyco/tap"
     ];
     masApps = {
       "DaisyDisk" = 411643860;
