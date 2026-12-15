@@ -60,6 +60,7 @@
       "raycast"
       "rectangle-pro"
       "redis-insight"
+      "rex-app"
       "setapp"
       "signal"
       "slack"
