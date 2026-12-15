@@ -18,6 +18,7 @@
       "pulumi"
       "yt-dlp"
       # taps
+      "ttscoff/thelab/mk"
     ];
     casks = [
       "1password"
@@ -85,6 +86,7 @@
       "anthropics/tap"
       "azure/functions"
       "FelixKratz/formulae"
+      "ttscoff/thelab"
     ];
     masApps = {
       "DaisyDisk" = 411643860;
