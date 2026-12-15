@@ -1,20 +1,29 @@
 return {
     "nvim-treesitter/nvim-treesitter",
+    branch = "main",
+    lazy = false,
     build = ":TSUpdate",
-    branch = "master",
     dependencies = {
         "nvim-treesitter/nvim-treesitter-textobjects",
     },
-    opts = {
-        ensure_installed = { "go", "lua", "typescript" },
-        auto_install = true,
-        highlight = {
-            enable = true,
-        },
-        indent = { enable = true },
-    },
-    config = function(_, opts)
-        ---@diagnostic disable-next-line: missing-fields
-        require("nvim-treesitter.configs").setup(opts)
+    config = function()
+        require("nvim-treesitter").install({
+            "go",
+            "lua",
+            "typescript",
+            "markdown",
+            "markdown_inline",
+            "vim",
+            "gitcommit",
+            "git_rebase",
+        })
+
+        vim.api.nvim_create_autocmd("FileType", {
+            callback = function(args)
+                if pcall(vim.treesitter.start, args.buf) then
+                    vim.bo[args.buf].indentexpr = "v:lua.require'nvim-treesitter'.indentexpr()"
+                end
+            end,
+        })
     end,
 }

@@ -62,6 +62,7 @@
     socat
     terraform
     tmux
+    tree-sitter
     ugrep
     unzip
     uv
