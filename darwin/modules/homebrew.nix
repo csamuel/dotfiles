@@ -71,6 +71,7 @@
       "the-unarchiver"
       "tidal"
       "tigervnc"
+      "tinyhand"
       "tower"
       "transmission"
       "visual-studio-code"
